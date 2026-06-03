@@ -39,9 +39,9 @@ Learn how to effectively report bugs and request features for Apache Superset.
    ```
 
 2. **Check Documentation**
-   - [User Documentation](https://superset.apache.org/docs/intro)
-   - [FAQ](https://superset.apache.org/docs/frequently-asked-questions)
-   - [Configuration Guide](https://superset.apache.org/docs/configuration/configuring-superset)
+   - [User Documentation](/user-docs/)
+   - [FAQ](/user-docs/faq)
+   - [Configuration Guide](/admin-docs/configuration/configuring-superset)
 
 3. **Verify Version**
    ```bash
