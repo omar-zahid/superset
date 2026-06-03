@@ -36,19 +36,25 @@ To set up your local environment for documentation development:
 
 ```bash
 cd docs
-npm install
-npm run start
+yarn install --frozen-lockfile
+yarn start
 ```
 
 The site will be available at http://localhost:3000
+
+For a faster startup that skips generated content, use:
+
+```bash
+yarn start:quick
+```
 
 ### Build
 
 To create a production build:
 
 ```bash
-npm run build
-npm run serve  # Test the build locally
+yarn build
+yarn serve  # Test the build locally
 ```
 
 ### Deployment
