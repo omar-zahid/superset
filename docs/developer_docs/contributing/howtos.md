@@ -673,7 +673,7 @@ It's possible to configure database queries for charts to operate in `async` mod
 
 ## Need Help?
 
-- Check the [FAQ](https://superset.apache.org/docs/frequently-asked-questions)
+- Check the [FAQ](https://superset.apache.org/user-docs/faq)
 - Ask in [Slack](https://apache-superset.slack.com)
 - Search [GitHub Issues](https://github.com/apache/superset/issues)
 - Post in [GitHub Discussions](https://github.com/apache/superset/discussions)
