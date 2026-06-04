@@ -86,7 +86,7 @@ Since `docker compose` is primarily designed to run a set of containers on **a s
 and can't credibly support **high availability** as a result, we do not support nor recommend
 using our `docker compose` constructs to support production-type use-cases. For single host
 environments, we recommend using [minikube](https://minikube.sigs.k8s.io/docs/start/) along
-our [installing on k8s](https://superset.apache.org/docs/installation/running-on-kubernetes)
+our [installing on k8s](https://superset.apache.org/admin-docs/installation/kubernetes)
 documentation.
 :::
 
@@ -260,7 +260,7 @@ instance, but many people like to run that tooling from their host.
 Assuming you already have a way to setup your python environments
 like `pyenv`, `virtualenv` or something else, all you should have to
 do is to install our dev, pinned python requirements bundle, after installing
-the prerequisites mentioned in [OS Dependencies](https://superset.apache.org/docs/installation/pypi/#os-dependencies)
+the prerequisites mentioned in [OS Dependencies](https://superset.apache.org/admin-docs/installation/pypi/#os-dependencies)
 
 ```bash
 pip install -r requirements/development.txt
@@ -374,7 +374,7 @@ functioning across environments.
 
 #### OS Dependencies
 
-Make sure your machine meets the [OS dependencies](https://superset.apache.org/docs/installation/pypi#os-dependencies) before following these steps.
+Make sure your machine meets the [OS dependencies](https://superset.apache.org/admin-docs/installation/pypi#os-dependencies) before following these steps.
 You also need to install MySQL.
 
 Ensure that you are using Python version 3.9, 3.10 or 3.11, then proceed with:
@@ -622,7 +622,7 @@ Alternatively, there are other NPM commands you may find useful:
 
 #### Docker (docker compose)
 
-See docs [here](https://superset.apache.org/docs/installation/docker-compose)
+See docs [here](https://superset.apache.org/admin-docs/installation/docker-compose)
 
 #### Updating NPM packages
 
