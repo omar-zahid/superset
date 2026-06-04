@@ -31,6 +31,7 @@
     "update:readme-db-logos": "node scripts/generate-database-docs.mjs --update-readme",
     "eslint": "eslint .",
     "lint:docs-links": "node scripts/lint-docs-links.mjs",
+    "lint:canonical-links": "node scripts/lint-canonical-links.mjs",
     "version:add": "node scripts/manage-versions.mjs add",
     "version:remove": "node scripts/manage-versions.mjs remove",
     "version:add:user_docs": "node scripts/manage-versions.mjs add user_docs",

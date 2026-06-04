@@ -81,7 +81,7 @@ Everything you need to contribute to the Apache Superset project. This section i
 ## Additional Resources
 
 ### External Documentation
-- **[User Documentation](https://superset.apache.org/docs/intro)** - Using Superset
+- **[User Documentation](https://superset.apache.org/user-docs/intro)** - Using Superset
 - **[API Documentation](/developer-docs/api)** - REST API reference
 - **[Configuration Guide](https://superset.apache.org/admin-docs/configuration/configuring-superset)** - Setup and configuration
 
@@ -122,7 +122,7 @@ Everything you need to contribute to the Apache Superset project. This section i
 <td>
 
 **I need help**
-1. [Check the FAQ](https://superset.apache.org/docs/frequently-asked-questions)
+1. [Check the FAQ](https://superset.apache.org/user-docs/frequently-asked-questions)
 2. [Ask in Slack](https://apache-superset.slack.com)
 3. [Start a discussion](https://github.com/apache/superset/discussions)
 
