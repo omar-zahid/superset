@@ -42,6 +42,25 @@ npm run start
 
 The site will be available at http://localhost:3000
 
+### Quick Validation for Docs-Only PRs
+
+If your change is limited to documentation content (e.g., fixing typos, updating guides,
+adding new pages), run the lightweight validation command before opening your PR:
+
+```bash
+cd docs
+yarn validate:quick
+```
+
+This runs ESLint and the docs link checker, which is sufficient for most prose-only changes.
+
+For larger changes that affect generated content, navigation, or Docusaurus configuration,
+you should still run a full build to catch additional issues:
+
+```bash
+yarn build
+```
+
 ### Build
 
 To create a production build:
