@@ -117,8 +117,8 @@ You can also [download the .svg](https://github.com/apache/superset/tree/master/
 ## Additional Resources
 
 ### Official Documentation
-- [Apache Superset Documentation](https://superset.apache.org/docs/intro)
-- [API Documentation](https://superset.apache.org/docs/api)
+- [Apache Superset Documentation](https://superset.apache.org/user-docs/intro)
+- [API Documentation](https://superset.apache.org/developer-docs/api)
 - [Configuration Guide](https://superset.apache.org/admin-docs/configuration/configuring-superset)
 
 ### Community Resources
