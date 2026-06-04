@@ -40,7 +40,8 @@
     "version:remove:user_docs": "node scripts/manage-versions.mjs remove user_docs",
     "version:remove:admin_docs": "node scripts/manage-versions.mjs remove admin_docs",
     "version:remove:developer_docs": "node scripts/manage-versions.mjs remove developer_docs",
-    "version:remove:components": "node scripts/manage-versions.mjs remove components"
+    "version:remove:components": "node scripts/manage-versions.mjs remove components",
+    "validate:quick": "yarn run eslint && yarn run lint:docs-links"
   },
   "dependencies": {
     "@ant-design/icons": "^6.2.3",
