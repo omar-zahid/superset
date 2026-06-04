@@ -299,7 +299,7 @@ Highlights:
 - Feature 2
 - Bug fixes and improvements
 
-Download: https://superset.apache.org/docs/installation/
+Download: https://superset.apache.org/admin-docs/installation/installation-methods
 Release Notes: https://github.com/apache/superset/releases/tag/vX.Y.Z
 PyPI: https://pypi.org/project/apache-superset/
 Docker: docker pull apache/superset:X.Y.Z
